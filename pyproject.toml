@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "qwed-legal"
 version = "0.5.1"
-description = "Deterministic rejection layer for computational legal claims. Verifies dates, amounts, and structured constraints; blocks unproven legal outputs."
+description = "Deterministic rejection layer for computational legal claims: checks dates, amounts and structured constraints, and rejects what it cannot prove. Not a legal reasoning engine."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"

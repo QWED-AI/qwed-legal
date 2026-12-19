@@ -1,7 +1,7 @@
 {
     "name": "@qwed-ai/legal",
     "version": "0.5.1",
-    "description": "TypeScript wrapper for QWED-Legal - Verification guards for legal contracts",
+    "description": "TypeScript wrapper for QWED Legal: checks dates, amounts and structured constraints in legal outputs, and rejects what it cannot prove.",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
     "scripts": {
