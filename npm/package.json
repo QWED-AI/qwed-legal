@@ -1,7 +1,7 @@
 {
     "name": "@qwed-ai/legal",
     "version": "0.5.1",
-    "description": "TypeScript wrapper for QWED Legal: checks dates, amounts and structured constraints in legal outputs, and rejects what it cannot prove.",
+    "description": "TypeScript wrapper for QWED Legal (needs Python and qwed-legal): checks dates, amounts and structured constraints in legal outputs, and rejects what it cannot prove. Not a legal reasoning engine.",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
     "scripts": {
